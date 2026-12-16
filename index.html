@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSA30203 e-Portfolio · Syahirah</title>
+  <meta name="description" content="CSA30203 Special Topics in Computer Network Security individual e-portfolio by Nurul Syahirah Elias: career exploration, skills-gap analysis and development plan as a Secure Software Developer.">
+  <meta name="theme-color" content="#4f6b3c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 20h40l-4 36a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z' fill='%237fa05a'/%3E%3Cpath d='M12 20h40l-1.2 11H13.2z' fill='%23f3a7b4'/%3E%3Crect x='9' y='14' width='46' height='7' rx='3.5' fill='%234f6b3c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h40l-4 36a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z" fill="#7fa05a"/><path d="M12 20h40l-1.2 11H13.2z" fill="#f3a7b4"/><rect x="9" y="14" width="46" height="7" rx="3.5" fill="#4f6b3c"/><rect x="38" y="2" width="5" height="18" rx="2.5" fill="#e46a7e" transform="rotate(14 40 11)"/></svg>
+      <span>Syahirah<small>CSA30203 e-Portfolio</small></span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#selected">My Career</a></li>
+        <li><a href="#future">Future</a></li>
+        <li><a href="#skills">Skills &amp; Gaps</a></li>
+        <li><a href="#plan">Plan</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+      </ul>
+    </nav>
+    <div class="nav__tools">
+      <button class="icon-btn" id="motionBtn" type="button" aria-pressed="false" aria-label="Pause background animation" title="Pause background animation">
+        <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>
+        <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle light or dark mode" title="Light / dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">a · About</a></li>
+      <li><a href="#careers">b · Careers</a></li>
+      <li><a href="#selected">c · My Career</a></li>
+      <li><a href="#future">d · Future</a></li>
+      <li><a href="#skills">e · Skills &amp; Gaps</a></li>
+      <li><a href="#plan">f · Plan</a></li>
+      <li><a href="#reflection">g · Reflection</a></li>
+      <li><a href="#evidence">h · Evidence</a></li>
+      <li><a href="https://syhrahhh11.github.io/portfolio_nurulsyahirah/" target="_blank" rel="noopener">💼 My professional portfolio ↗</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="reveal">
+        <span class="eyebrow">🍵 CSA30203 · Special Topics in Computer Network Security · Individual e-Portfolio</span>
+        <h1 aria-label="Hi, I'm Syahirah — brewing secure software, one layer at a time.">Hi, I'm Syahirah —<br>brewing<span class="hl-line"><span class="hl"><span class="rotator" aria-hidden="true" data-words="secure software|safer APIs|trusted web apps|secure IoT devices">secure software</span><span class="caret" aria-hidden="true"></span></span>,</span>one layer at a time.</h1>
+        <p class="hero__lead">I'm <strong>Nurul Syahirah Elias</strong>, a final-year <strong>Bachelor of Computer Science (Software Development) with Honours</strong> student at the Faculty of Informatics and Computing, Universiti Sultan Zainal Abidin (UniSZA). I love building apps, websites and now IoT products. This e-portfolio explores how I can become a <strong>Secure Software Developer</strong>: someone who builds front-end and back-end systems that people can trust.</p>
+        <div class="hero__meta">
+          <span class="chip chip--brand">🎓 Final-year BCS (Software Development)</span>
+          <span class="chip chip--accent">🛡️ Selected career: Secure Software Developer</span>
+        </div>
+        <div class="btns">
+          <a class="btn btn--solid" href="#selected">See my chosen career →</a>
+          <a class="btn btn--ghost" href="#evidence">📎 See my evidence</a>
+          <a class="btn btn--ghost" href="https://syhrahhh11.github.io/portfolio_nurulsyahirah/" target="_blank" rel="noopener">💼 Professional portfolio ↗</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="cup">
+          <div class="cup__straw" aria-hidden="true"></div>
+          <div class="cup__glass">
+            <img src="assets/img/profile.jpeg" alt="Nurul Syahirah at her KPTM convocation holding the Chief Executive Officer's Special Award" width="480" height="480">
+          </div>
+          <!-- Achievement pop-ups: each badge cycles through its list. Add or remove <div class="b"> lines freely. -->
+          <div class="cup__badge float" data-rotate aria-label="Academic achievements">
+            <div class="b on">🏅 Dean's Award ×3<span>Sem II 2024/2025 · Sem I &amp; II 2025/2026</span></div>
+            <div class="b">🏆 CEO's Special Award<span>KPTM Diploma · CGPA 3.83</span></div>
+            <div class="b">🎓 Google AI Essentials<span>&amp; Prompting Essentials · Coursera</span></div>
+            <div class="b">🛡️ Cybersecurity challenges<span>Siber Merdeka · Agentic AI Hackathon</span></div>
+          </div>
+          <div class="cup__badge cup__badge--r float float--slow" data-rotate aria-label="Competition achievements">
+            <div class="b on">🥇 IT Ideation Gold<span>KPTM Batu Pahat 2023</span></div>
+            <div class="b">🥉 MPI 2025 Bronze<span>Innovation Week, UniSZA</span></div>
+            <div class="b">🚀 Top 30 Finalist<span>The Great Challenge Demo Day 2025</span></div>
+            <div class="b">🤖 3rd Finalist, Line Follower<span>Intl. World Robotic Center 2026</span></div>
+            <div class="b">🏆 Netball Gold<span>KPTM Netball Competition 2023</span></div>
+            <div class="b">♟️ Chess Bronze<span>KUPTM Open Chess (KO2C) 2022</span></div>
+            <div class="b">🎉 Runner-up, SAF 2024 &amp; 2025<span>Inter-faculty games · Team FIK</span></div>
+          </div>
+          <div class="cup__badge cup__badge--m float" data-rotate aria-label="Leadership roles">
+            <div class="b on">👑 Deputy President<span>PMFIK, UniSZA 2025/2026</span></div>
+            <div class="b">🎤 Programme Director<span>Festival IT4U 15.0 · 2026</span></div>
+            <div class="b">🤖 Secretary General<span>RoboPRO Club 2026/2027</span></div>
+            <div class="b">💰 Treasurer<span>3 international programmes</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= (a) ABOUT ================= -->
+<section class="section section--tint" id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">a · About me</div>
+      <h2>My academic background, interests &amp; career direction</h2>
+      <p>I'm a software development student who loves building things. I enjoy <strong>front-end</strong> work the most because I love designing how an app or website looks and feels, but I also enjoy <strong>back-end</strong> programming, where I make everything behind the screen actually work.</p>
+      <p>I love being part of organisations. They let me meet new people in different environments, and I can either run my own programmes or join other people's to grow my experience and soft skills. Over the years I have held many different roles, such as director, secretary, treasurer, facilitator, trainer and committee member, and each one added something new to my resume.</p>
+      <p style="margin:0">Right now I'm learning something new: <strong>3D modelling</strong> for my final year project. For session 2026/2027 I am the <strong>Secretary General (Setiausaha Agung) of the RoboPRO Club</strong>, UniSZA.</p>
+    </div>
+
+    <div class="grid grid--2 about-grid">
+      <div class="card card--pad-lg reveal">
+        <h3><span class="ico">🎓</span>Academic journey</h3>
+        <ol class="timeline">
+          <li>
+            <div class="when">Diploma · 2021 – 2023</div>
+            <h4>Diploma in Information Technology, Kolej Poly-Tech MARA (KPTM) Batu Pahat</h4>
+            <p class="small muted">Graduated with a <strong>CGPA of 3.83</strong>, on the Dean's List throughout, and received the <strong>Chief Executive Officer's Special Award</strong> at KPTM's 39th Convocation (2023).</p>
+            <p class="small muted" style="margin:0 0 4px">🥇 <strong>Gold, IT Ideation KPTM Batu Pahat 2023</strong>: my diploma final year project, a 2D game I built in Unity from scratch.</p>
+            <p class="small muted" style="margin:0 0 4px">🏆 <strong>Gold medal, KPTM Netball Competition 2023</strong>.</p>
+            <p class="small muted" style="margin:0 0 4px">♟️ <strong>Bronze medal, KUPTM Open Chess Championship (KO2C) 2022</strong> (Best KUPTM/KPTM category), and played chess for KPTM at SUPTEM 2023.</p>
+            <p class="small muted" style="margin:0 0 4px">📝 <strong>MUET Band 3.5</strong> (2023).</p>
+            <p class="small muted" style="margin:0">💼 <strong>Intern, BisWorld Solution Sdn. Bhd.</strong> (July – October 2023): helped develop a company system and updated the company portal.</p>
+            <p class="small muted" style="margin:4px 0 0">🛍️ <strong>Part-time work:</strong> promoter and cashier at Vern's (2021, 2022 and early 2024), and content creator cum live host at Vista Impian Sdn. Bhd. (June – September 2024).</p>
+          </li>
+          <li>
+            <div class="when">Degree · 2024 – now (final year)</div>
+            <h4>Bachelor of Computer Science (Software Development) with Honours, UniSZA</h4>
+            <p class="small muted">Current <strong>CGPA 3.51</strong>. My Final Year Project is <strong>SmartTactile: An IoT-Enabled Semantic Learning System for Animal Classification among Primary School Students with Visual Impairments</strong>, a complete IoT product built with ESP32/Arduino, and I'm learning 3D modelling to design it. Currently taking CSA30203 Special Topics in Computer Network Security.</p>
+            <p class="small muted" style="margin:0 0 4px">🏅 <strong>Dean's Award</strong> three times: Semester II 2024/2025, Semester I 2025/2026 and Semester II 2025/2026.</p>
+            <p class="small muted" style="margin:0 0 4px">🥉 <strong>Bronze medal, Minggu Penyelidikan &amp; Inovasi (MPI) 2025</strong>.</p>
+            <p class="small muted" style="margin:0">💻 <strong>Projects, Semester II 2025/2026:</strong> StartupSphere, a startup incubation and mentorship web platform (CodeIgniter 4 + MySQL), and Smart Campus Assistant, an Android app with Firebase.</p>
+          </li>
+          <li>
+            <div class="when">Next</div>
+            <h4>Internship as a Junior Software Engineer (front-end / back-end), then a Secure Software Developer</h4>
+          </li>
+        </ol>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <h3><span class="ico ico--accent">💡</span>Computing areas I enjoy</h3>
+          <div class="tags">
+            <span class="tag tag--accent">⭐ Front-end &amp; UI design</span>
+            <span class="tag">Back-end programming &amp; APIs</span>
+            <span class="tag">IoT &amp; robotics</span>
+            <span class="tag tag--accent">3D modelling</span>
+            <span class="tag">Game development</span>
+            <span class="tag">AI tools</span>
+            <span class="tag tag--accent">Secure coding</span>
+          </div>
+          <p class="small muted" style="margin:12px 0 0">⭐ My favourite. Design is where I have the most fun, but I still enjoy coding the logic behind it.</p>
+        </div>
+        <div class="card reveal">
+          <h3><span class="ico">🧰</span>Existing skills</h3>
+          <p class="small"><strong>Technical:</strong> C++, C#, HTML/CSS/JavaScript, PHP with CodeIgniter 4 and Laravel, MySQL (phpMyAdmin), Node.js with Express, Android Studio with Firebase, ESP32/Arduino programming, Unity (2D games), Blender (learning), Git/GitHub, VS Code, and networking fundamentals from my diploma (TCP/IP, IP addressing, LAN).</p>
+          <p class="small" style="margin:0"><strong>Personal:</strong> leadership, financial responsibility, event management, public speaking and facilitation, live presenting and customer service (from my part-time jobs), teamwork, discipline (silat Gayong), strategic thinking (chess), and working under pressure.</p>
+        </div>
+        <div class="card reveal">
+          <h3><span class="ico ico--accent">🎯</span>Type of work &amp; initial aspiration</h3>
+          <p class="small">I like work where I <strong>create something new</strong>, such as an app, a website or a device, and then see real people use it. I enjoy solving problems step by step and explaining ideas to others.</p>
+          <p class="small" style="margin:0">My first aspiration was simply to be a <strong>software developer</strong>. Through CSA30203 and my IoT project, I realised every app and device I build talks over a network and can be attacked. Now I want to be a <strong>Secure Software Developer</strong>, starting with an internship as a Junior Software Engineer.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Leadership & co-curricular, by session ===== -->
+    <div class="card reveal" style="margin-top:18px">
+      <h3><span class="ico">🌱</span>Leadership &amp; co-curricular: where my soft skills come from</h3>
+      <p class="small muted">Organisations are where I learned to plan, communicate, handle money and lead people. Here is what I did each session at UniSZA.</p>
+
+      <div class="grid grid--2" style="margin-top:14px">
+        <!-- 2024/2025 -->
+        <div>
+          <span class="tag tag--accent">Session 2024/2025</span>
+          <h4 style="margin-top:12px">Leadership roles</h4>
+          <ul class="list small">
+            <li><strong>Treasurer 1 (Bendahari 1)</strong> and <strong>Exco Sports &amp; Recreation</strong>, Student Association of the Faculty of Informatics &amp; Computing (PMFIK).</li>
+            <li><strong>Programme Director, Unity Sport</strong>: a collaboration programme of traditional sports for UniSZA students and staff together with the local community.</li>
+            <li><strong>Secretary, IT4U 14.0 (Series 1)</strong>: a programme for primary and secondary school pupils and teachers across Besut. One of the activities was teaching them how to use AI.</li>
+            <li><strong>Treasurer for 3 international programmes</strong>: <em>Metaverse 101: Creating Your First Virtual Space</em>, <em>EXACAB: Exploring Art and Culture Across Borders Through Metaverse</em>, and <em>3D Workshop: Crafting Culture in Digital Form</em>.</li>
+            <li><strong>Secretary, IndoMas Esports</strong>: an international esports programme.</li>
+            <li>Many other committee roles while handling programmes.</li>
+          </ul>
+          <h4>Competitions</h4>
+          <ul class="list small">
+            <!-- ✏️ EDIT: your CV says "Top 20 finalist" for The Great Challenge. Make sure this matches. -->
+            <li><strong>The Great Challenge Weekend Hackathon 2024</strong> (in collaboration with MRANTI): our team was one of the Top 10 from UniSZA chosen to pitch on stage. We passed the second pitching and were selected as a <strong>Top 30 finalist for The Great Challenge Demo Day 2025</strong> (semi-final), but did not win at the final stage.</li>
+            <li>With the same product, we won a <strong>Bronze medal at MPI 2025</strong>.</li>
+            <!-- ✏️ CHECK: is "1st place in the sports parade" still correct? Your evidence says SAF 2024 runner-up. -->
+            <li><strong>Runner-up, Sukan Antara Fakulti (SAF) 2024</strong> with Team FIK, and <strong>1st place in the sports parade</strong>, as PMFIK Exco Sports &amp; Recreation.</li>
+          </ul>
+          <h4>Silat</h4>
+          <ul class="list small" style="margin-bottom:0">
+            <li>Active member, Persatuan Seni Silat Gayong Jati Malaysia (PSSGJM), UniSZA Kampus Besut. Passed the belt grading course and earned my <strong>white belt</strong>.</li>
+          </ul>
+        </div>
+
+        <!-- 2025/2026 -->
+        <div>
+          <span class="tag">Session 2025/2026</span>
+          <h4 style="margin-top:12px">Leadership roles</h4>
+          <ul class="list small">
+            <li><strong>Deputy President (Naib Yang Di-Pertua)</strong>, PMFIK, UniSZA.</li>
+            <li><strong>Programme Director, Festival IT4U 15.0</strong>: <em>“Ke Arah Generasi Khalifah Masa Depan Celik AI”</em>.</li>
+            <li><strong>Trainer, RoboPRO Club</strong>: teaching at schools that invite the club and at programmes inside UniSZA. I was also a RoboPRO trainer at Kembara Digital.</li>
+            <li><strong>Facilitator</strong>: Kembara Digital, Future Leaders Camp Kemaman, Jejak Kasih and more, including a <strong>Tinkercad programme</strong> for school pupils with RoboPRO.</li>
+            <li>Committee roles in many programmes, such as photography, protocol and food.</li>
+          </ul>
+          <h4>Competitions &amp; certificates</h4>
+          <ul class="list small">
+            <li><strong>3rd finalist, Line Follower (University/Public)</strong>, International World Robotic Center Competition 2026 (4.0).</li>
+            <li><strong>Runner-up, SAF 2025</strong> with Team FIK, where I played in the <strong>chess</strong> event.</li>
+            <li><strong>Google AI Essentials</strong> and <strong>Google Prompting Essentials</strong> (Coursera), and <strong>AI Nation 2030: The MADANI Approach</strong> certificates.</li>
+            <li>Participant, <strong>Siber Merdeka Challenge 2026: Pintasan Digital</strong> (UTHM, with GDEX and Anon Security).</li>
+            <li>Participant, <strong>Agentic AI Cybersecurity Hackathon 2026</strong> (UTAR).</li>
+            <li>Took part in the <strong>SEDIC</strong> competition but did not make it to the final stage.</li>
+          </ul>
+          <h4>Silat</h4>
+          <ul class="list small" style="margin-bottom:0">
+            <li>Still an active PSSGJM member. Passed the next belt grading course and earned my <strong>green belt</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;padding-top:16px;border-top:1px dashed var(--line)">
+        <span class="tag tag--accent">Now · Session 2026/2027</span>
+        <p class="small" style="margin:10px 0 0"><strong>Secretary General (Setiausaha Agung), RoboPRO Club</strong>, UniSZA. This new role completes my mix of experience: director, deputy president, secretary, treasurer, trainer and facilitator.</p>
+        <p class="small" style="margin:8px 0 0"><strong>SAF 2026</strong>: played <strong>esports (PUBG Mobile)</strong> for Team FIK.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= (b) CAREER EXPLORATION ================= -->
+<section class="section section--berry" id="careers">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">b · Career exploration</div>
+      <h2>Three security-related careers I explored</h2>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Careers explored">
+      <button class="tab" role="tab" id="t-ssd" aria-selected="true" aria-controls="p-ssd" type="button"><b>Secure Software Developer <span class="pick">My pick</span></b><span>Software Development</span></button>
+      <button class="tab" role="tab" id="t-appsec" aria-selected="false" aria-controls="p-appsec" tabindex="-1" type="button"><b>Application Security Engineer</b><span>Software Engineering</span></button>
+      <button class="tab" role="tab" id="t-iot" aria-selected="false" aria-controls="p-iot" tabindex="-1" type="button"><b>IoT Security Engineer</b><span>IoT</span></button>
+    </div>
+
+    <p class="small muted reveal" style="margin:14px 0 18px">My status for each skill and certification: <span class="tag">✅&nbsp;have</span> <span class="tag tag--accent">🔄&nbsp;learning</span> <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span>. My full gap analysis is in <a href="#skills">section e</a> and my plan to close the gaps is in <a href="#plan">section f</a>.</p>
+
+    <!-- Secure Software Developer -->
+    <div class="panel card card--pad-lg reveal" role="tabpanel" id="p-ssd" aria-labelledby="t-ssd">
+      <h3>💻 Secure Software Developer</h3>
+      <p class="muted">Designs and builds front-end and back-end features with security built in from the first line of code, instead of fixing it after an attack.</p>
+      <p class="small"><strong>💭 My connection:</strong> this is the closest to what I already do. I enjoy designing the front end most, and I have built complete systems myself: <strong>StartupSphere</strong>, a startup incubation and mentorship web platform (CodeIgniter 4 + MySQL), and <strong>Smart Campus Assistant</strong>, an Android app with Firebase. For my diploma FYP I built a 2D Unity game that won Gold at IT Ideation, and at BisWorld Solution I helped develop a real company system.</p>
+      <div class="facts">
+        <div class="fact"><h4>📋 Main responsibilities</h4><ul class="list small">
+          <li>Design and build web front ends and back-end APIs that handle user data safely</li>
+          <li>Check every input from users, so forms and URLs cannot be used to attack the database</li>
+          <li>Build login, sessions and user roles properly, so users only see their own data</li>
+          <li>Keep libraries and packages updated and fix security bugs quickly</li>
+          <li>Test my own code and review teammates' code before it goes live</li></ul></div>
+        <div class="fact"><h4>💻 Technical skills</h4><ul class="list small">
+          <li>Front-end: HTML, CSS, JavaScript and UI design (my strongest area) <span class="tag">✅&nbsp;have</span></li>
+          <li>Back-end: PHP (CodeIgniter 4, Laravel), Node.js/Express, MySQL <span class="tag">✅&nbsp;have</span></li>
+          <li>Mobile: Android Studio with Firebase <span class="tag">✅&nbsp;have</span></li>
+          <li>How the web works: HTTP/HTTPS, cookies, APIs <span class="tag">✅&nbsp;have</span></li>
+          <li>Secure login: password hashing, tokens, CSRF protection <span class="tag tag--accent">🔄&nbsp;learning</span></li>
+          <li>Git and GitHub for teamwork and version control <span class="tag">✅&nbsp;have</span></li></ul></div>
+        <div class="fact"><h4>🤝 Personal / professional skills</h4><ul class="list small">
+          <li>Teamwork: I've worked in many committees and hackathon teams</li>
+          <li>Communication: explaining features to designers, testers and users</li>
+          <li>Patience and attention to detail when debugging</li>
+          <li>Willingness to keep learning, like I'm doing now with 3D modelling</li></ul></div>
+        <div class="fact"><h4>📜 Qualifications &amp; certifications</h4><ul class="list small">
+          <li>Degree in Computer Science (Software Development) <span class="tag tag--accent">🔄&nbsp;final&nbsp;year</span></li>
+          <li>Entry level: ISC2 Certified in Cybersecurity (CC), CompTIA Security+ <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>Hands-on practice: PortSwigger Web Security Academy (free) <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>Advanced: ISC2 CSSLP (secure software lifecycle) <span class="tag tag--accent">🎯&nbsp;long&nbsp;term</span></li></ul></div>
+        <div class="fact"><h4>🏢 Possible industries</h4><p class="small" style="margin:0">Software houses, banking and fintech, e-commerce, government digital services, start-ups (like the ones I met at The Great Challenge), and game studios with online features.</p></div>
+        <div class="fact"><h4>📈 Career progression</h4><div class="ladder small"><span>Intern</span><i>→</i><span>Junior Software Engineer</span><i>→</i><span>Software Engineer</span><i>→</i><span>Senior / Tech Lead</span><i>→</i><span>Software or Security Architect</span></div></div>
+      </div>
+    </div>
+
+    <!-- AppSec -->
+    <div class="panel card card--pad-lg" role="tabpanel" id="p-appsec" aria-labelledby="t-appsec" hidden>
+      <h3>🛡️ Application Security Engineer</h3>
+      <p class="muted">A specialist who tests and reviews the apps that developers build, and helps them fix weaknesses before attackers find them.</p>
+      <p class="small"><strong>💭 My connection:</strong> hackathons like The Great Challenge and competitions like SEDIC taught me to look at a product critically and find its weak points. I also joined two cybersecurity challenges, Siber Merdeka (UTHM) and the Agentic AI Cybersecurity Hackathon (UTAR), which made me curious about how attackers think. But this job is more about testing other people's code than creating my own.</p>
+      <div class="facts">
+        <div class="fact"><h4>📋 Main responsibilities</h4><ul class="list small">
+          <li>Look at new features and plan what could go wrong (threat modelling)</li>
+          <li>Test web apps and APIs to find security holes before attackers do</li>
+          <li>Run automatic security scanning tools on the code</li>
+          <li>Write clear reports and help developers fix the problems</li></ul></div>
+        <div class="fact"><h4>💻 Technical skills</h4><ul class="list small">
+          <li>Strong coding and code-reading skills <span class="tag">✅&nbsp;have</span></li>
+          <li>Deep understanding of HTTP, HTTPS and login systems <span class="tag tag--accent">🔄&nbsp;learning</span></li>
+          <li>Testing tools such as Burp Suite and OWASP ZAP <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>Knowing the most common web vulnerabilities and how to fix them <span class="tag tag--accent">🔄&nbsp;learning</span></li></ul></div>
+        <div class="fact"><h4>🤝 Personal / professional skills</h4><ul class="list small">
+          <li>Explaining risks politely, without blaming developers</li>
+          <li>Clear report writing (like the minutes and papers I write as a secretary)</li>
+          <li>Curiosity and strong ethics</li></ul></div>
+        <div class="fact"><h4>📜 Qualifications &amp; certifications</h4><ul class="list small">
+          <li>Degree in Computer Science or Software Engineering <span class="tag tag--accent">🔄&nbsp;final&nbsp;year</span></li>
+          <li>CompTIA Security+ <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>Burp Suite Certified Practitioner <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>ISC2 CSSLP <span class="tag tag--accent">🎯&nbsp;long&nbsp;term</span></li></ul></div>
+        <div class="fact"><h4>🏢 Possible industries</h4><p class="small" style="margin:0">Banks and fintech, telcos, large e-commerce platforms and cybersecurity consulting companies.</p></div>
+        <div class="fact"><h4>📈 Career progression</h4><div class="ladder small"><span>Software Developer</span><i>→</i><span>AppSec Engineer</span><i>→</i><span>Senior / Product Security Lead</span><i>→</i><span>Security Architect</span></div></div>
+      </div>
+    </div>
+
+    <!-- IoT Security -->
+    <div class="panel card card--pad-lg" role="tabpanel" id="p-iot" aria-labelledby="t-iot" hidden>
+      <h3>📡 IoT Security Engineer</h3>
+      <p class="muted">Protects connected devices, such as sensors, smart-home products and robots, and the networks they talk to.</p>
+      <p class="small"><strong>💭 My connection:</strong> my FYP, <strong>SmartTactile</strong>, is an IoT learning system on ESP32/Arduino that helps primary school pupils with visual impairments learn to classify animals. As a RoboPRO Club trainer I teach robotics and Tinkercad to school pupils, and our team was 3rd finalist in the Line Follower category at the International World Robotic Center Competition 2026. Devices are fun for me, but I still enjoy software and design more.</p>
+      <div class="facts">
+        <div class="fact"><h4>📋 Main responsibilities</h4><ul class="list small">
+          <li>Make sure device software (firmware) and its updates are safe</li>
+          <li>Give every device its own identity and password, with no default passwords</li>
+          <li>Encrypt the data that devices send over Wi-Fi to the server</li>
+          <li>Test devices for weaknesses before the product is released</li></ul></div>
+        <div class="fact"><h4>💻 Technical skills</h4><ul class="list small">
+          <li>C/C++ programming for ESP32 and Arduino <span class="tag">✅&nbsp;have</span></li>
+          <li>Wi-Fi, Bluetooth and MQTT communication <span class="tag tag--accent">🔄&nbsp;learning</span></li>
+          <li>Separating IoT devices from the main network <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>Reading and testing hardware and firmware <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li></ul></div>
+        <div class="fact"><h4>🤝 Personal / professional skills</h4><ul class="list small">
+          <li>Seeing the whole system: hardware, network and app</li>
+          <li>Patience when hardware doesn't work the first time</li>
+          <li>Teaching and documentation (like my RoboPRO training sessions)</li></ul></div>
+        <div class="fact"><h4>📜 Qualifications &amp; certifications</h4><ul class="list small">
+          <li>Degree in Computer Science or Computer Engineering <span class="tag tag--accent">🔄&nbsp;final&nbsp;year</span></li>
+          <li>CompTIA Security+ <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li>
+          <li>CertNexus Certified IoT Security Practitioner (CIoTSP) <span class="tag tag--accent">🎯&nbsp;to&nbsp;learn</span></li></ul></div>
+        <div class="fact"><h4>🏢 Possible industries</h4><p class="small" style="margin:0">Smart manufacturing, smart homes and cities, healthcare devices, agriculture technology, robotics and automotive.</p></div>
+        <div class="fact"><h4>📈 Career progression</h4><div class="ladder small"><span>Embedded / IoT Developer</span><i>→</i><span>IoT Security Engineer</span><i>→</i><span>Senior</span><i>→</i><span>Product Security Architect</span></div></div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="margin-top:40px">How the three careers compare to me</h3>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Career</th><th>Daily focus</th><th>Uses my coding skills</th><th>Network-security depth</th><th>Fit with what I enjoy</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr><td class="req">Secure Software Developer</td><td>Designing and building front-end &amp; back-end features</td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><strong>Selected</strong>: I keep designing and creating apps and websites, and make everything I build secure</td></tr>
+          <tr><td class="req">Application Security Engineer</td><td>Testing &amp; reviewing other people's code</td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>A possible later step once I have real developer experience</td></tr>
+          <tr><td class="req">IoT Security Engineer</td><td>Devices, firmware, device networks</td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="fit"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>Exciting because of my FYP and RoboPRO; I'll keep building IoT skills alongside</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">Dots are my own judgement (5 = strongest), based on my experience and my self-assessment in section e.</p>
+  </div>
+</section>
+
+<!-- ================= (c) SELECTED CAREER ================= -->
+<section class="section section--tint" id="selected">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">c · My selected career</div>
+      <h2>Secure Software Developer, and why network security is part of every feature</h2>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="card reveal"><h3><span class="ico">🧭</span>Why I chose it</h3><p class="small" style="margin:0">I love creating, not only checking. An Application Security Engineer mostly tests other people's code, and an IoT Security Engineer works mostly with devices. A Secure Software Developer keeps building every day, but builds things that can't be easily broken. It also leads directly to my next step: a <strong>Junior Software Engineer internship</strong> (October 2027).</p></div>
+      <div class="card reveal"><h3><span class="ico ico--accent">💚</span>How it relates to my interests</h3><p class="small" style="margin:0">My favourite part of development is <strong>front-end and UI design</strong>, and I also enjoy back-end programming. Both are exactly where attacks happen: forms, logins and APIs. My other interests fit too. My <strong>IoT FYP</strong> needs a secure app and API, and my <strong>Google AI Essentials</strong> certificate and teaching AI at IT4U made me curious about using AI to write code safely.</p></div>
+      <div class="card reveal"><h3><span class="ico">📚</span>How it relates to my academic background</h3><p class="small" style="margin:0">My <strong>Diploma in IT</strong> (CGPA 3.83) gave me networking basics and my first real system work during my internship at BisWorld Solution. My <strong>degree in Software Development</strong> (CGPA 3.51, Dean's Award three times) taught me software engineering, web and mobile development, and databases. I built StartupSphere with CodeIgniter 4 and Smart Campus Assistant with Android Studio and Firebase. CSA30203 connects them: I now see how every request from my app crosses a network and where it can be attacked.</p></div>
+    </div>
+
+    <h3 class="reveal" style="margin-top:40px">Where network security is relevant to the role</h3>
+    <p class="muted reveal">Every login, API call and sensor reading travels across a network. This is how a request from one of my apps moves, and what a secure developer must protect at each step:</p>
+    <div class="flow reveal">
+      <div class="hop"><h4>Front-end (browser)</h4><ul><li>HTTPS only</li><li>Secure, HttpOnly cookies</li><li>Escape output before showing it</li></ul><div class="threat">Stops: XSS, session theft</div></div>
+      <div class="hop"><h4>Network in transit</h4><ul><li>TLS encryption</li><li>Valid certificates</li><li>Encrypted data from IoT devices</li></ul><div class="threat">Stops: sniffing on public Wi-Fi</div></div>
+      <div class="hop"><h4>API entry point</h4><ul><li>Rate limiting</li><li>Token checking</li><li>Block too many login attempts</li></ul><div class="threat">Stops: brute force, bots</div></div>
+      <div class="hop"><h4>Back-end (CodeIgniter 4 / Firebase)</h4><ul><li>Validate every input</li><li>CSRF tokens on forms</li><li>Check the user owns the data</li></ul><div class="threat">Stops: injection, CSRF, data leaks</div></div>
+      <div class="hop"><h4>Database</h4><ul><li>Parameterised queries</li><li>Hashed passwords</li><li>Limited database permissions</li></ul><div class="threat">Stops: SQL injection, breaches</div></div>
+    </div>
+
+    <div class="grid grid--2" style="margin-top:28px">
+      <div class="card reveal">
+        <h3><span class="ico ico--accent">🔐</span>Security responsibilities I would hold</h3>
+        <ul class="list small">
+          <li><strong>Secure coding:</strong> validate every input and use the framework's safe features instead of writing risky code by hand.</li>
+          <li><strong>Authentication:</strong> strong password hashing, secure sessions, and two-factor login where needed.</li>
+          <li><strong>API security:</strong> check that each user can only access their own data, and limit how many requests one user can send.</li>
+          <li><strong>Data protection:</strong> encrypt personal data, collect only what is needed, and follow Malaysia's Personal Data Protection Act (PDPA).</li>
+          <li><strong>Application vulnerabilities:</strong> prevent common attacks such as SQL injection, cross-site scripting (XSS) and broken access control, and fix reported bugs quickly.</li>
+          <li><strong>Secure communication:</strong> use HTTPS/TLS for web apps and encrypted connections for IoT devices, and never put passwords or API keys inside the code.</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3><span class="ico">🧪</span>Real examples from my own work</h3>
+        <p class="small"><strong>StartupSphere (CodeIgniter 4 + MySQL):</strong> my web platform has logins for different users, such as startups and mentors, and stores their data in MySQL. With CSA30203, I now check four things: whether CodeIgniter's CSRF filter protects every form, whether I use the Query Builder with bound values instead of joining text into SQL, whether passwords are hashed, and whether a user can only edit their own data.</p>
+        <p class="small"><strong>Smart Campus Assistant (Android + Firebase):</strong> my app sends students' data from the phone to Firebase over the internet. Its safety depends on Firebase Authentication and Security Rules. If the rules are left open, anyone could read every student's data.</p>
+        <p class="small"><strong>My FYP, SmartTactile:</strong> my ESP32 sends data over Wi-Fi. If that data travels as plain HTTP, anyone on the same network could read or change it. So my device must use an encrypted connection, and the Wi-Fi password and API keys must never be uploaded to GitHub inside the code. Because its users are young children with visual impairments, any learning data it stores about them must also be kept private.</p>
+        <p class="small" style="margin:0"><strong>The Great Challenge &amp; MPI product:</strong> pitching to judges taught me that a product is only trusted if users feel their data is safe. Security is part of what makes a product worth using.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= (d) FUTURE ================= -->
+<section class="section section--berry" id="future">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">d · Future prospects</div>
+      <h2>Four developments that will shape my career</h2>
+    </div>
+    <div class="future">
+      <article class="card reveal">
+        <h3>🤖 Artificial intelligence</h3>
+        <p class="small muted">More and more code is now written with AI assistants, and many apps now include chatbots. AI-generated code can look correct but still contain security holes. Chatbots can also be tricked into leaking data (prompt injection). I have seen this first-hand: I hold the Google AI Essentials and Prompting Essentials certificates and taught AI to school pupils at IT4U.</p>
+        <div class="qa">
+          <div><b>(a) How it changes my career</b>Developers will write code faster, but they must <em>judge</em> AI suggestions instead of copying them. Reviewing code for security becomes part of every developer's daily work, not only the security team's.</div>
+          <div><b>(b) New skills I'll need</b>Reviewing AI-generated code for vulnerabilities, writing safe prompts, protecting API keys, and making sure user data is not sent to AI services without permission.</div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>📡 IoT expansion</h3>
+        <p class="small muted">Homes, farms, factories and hospitals are filling with connected devices. Many devices still ship with default passwords and send data without encryption, so attackers can take control of them. My FYP and my robotics work in the RoboPRO Club are part of this trend.</p>
+        <div class="qa">
+          <div><b>(a) How it changes my career</b>Software developers will build more apps, APIs and dashboards that talk to devices. They will be responsible for secure device-to-server communication, not only web pages.</div>
+          <div><b>(b) New skills I'll need</b>Encrypted communication on ESP32 (TLS/MQTTS), device authentication, safe firmware updates and storing secrets safely. My FYP is my first place to practise these.</div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>🧩 Zero Trust &amp; identity security</h3>
+        <p class="small muted">The old idea was “if you are inside the company network, you are trusted”. Zero Trust means no one is trusted automatically: every request must prove who it is and what it is allowed to do. Passwords are also slowly being replaced by passkeys and two-factor login.</p>
+        <div class="qa">
+          <div><b>(a) How it changes my career</b>Every app and API I build must check identity and permissions by itself, even for internal company systems like the one I helped build at BisWorld Solution.</div>
+          <div><b>(b) New skills I'll need</b>OAuth 2.0 and token-based login, passkeys, two-factor authentication, and role-based access control in my web and mobile apps.</div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>⚖️ Privacy &amp; regulatory requirements</h3>
+        <p class="small muted">Malaysia now has the <strong>Cyber Security Act 2024</strong>, and the <strong>Personal Data Protection Act</strong> was updated in 2024 so that companies must report data breaches. Companies are now legally responsible for how their software protects personal data.</p>
+        <div class="qa">
+          <div><b>(a) How it changes my career</b>Writing secure code becomes a legal and business requirement, not a bonus. Employers will prefer developers who already understand privacy, which increases demand for secure developers in Malaysia.</div>
+          <div><b>(b) New skills I'll need</b>Understanding the PDPA, designing apps that collect only necessary data (privacy by design), documenting security decisions, and keeping proper logs so breaches can be investigated.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= (e) SKILLS & GAPS ================= -->
+<section class="section section--tint" id="skills">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">e · Transferable skills &amp; competency gaps</div>
+      <h2>Where I am now vs. what the role needs</h2>
+    </div>
+
+    <div class="grid grid--2" style="align-items:start">
+      <div class="card reveal">
+        <h3><span class="ico">📊</span>Readiness snapshot</h3>
+        <div class="legend"><span><i style="background:linear-gradient(90deg,var(--matcha-400),var(--matcha-600))"></i>My level now</span><span><i style="background:var(--accent);width:4px"></i>What a junior secure developer needs</span></div>
+        <div class="meters">
+          <div class="meter"><div class="meter__top">Front-end &amp; UI design<span>Good</span></div><div class="meter__bar"><div class="meter__now" data-now="72"></div><div class="meter__need" data-need="70"></div></div></div>
+          <div class="meter"><div class="meter__top">Programming (C++, C#, JS, PHP)<span>Intermediate</span></div><div class="meter__bar"><div class="meter__now" data-now="66"></div><div class="meter__need" data-need="75"></div></div></div>
+          <div class="meter"><div class="meter__top">Back-end (CodeIgniter 4, Firebase)<span>Intermediate</span></div><div class="meter__bar"><div class="meter__now" data-now="58"></div><div class="meter__need" data-need="70"></div></div></div>
+          <div class="meter"><div class="meter__top">Communication &amp; leadership<span>Strong</span></div><div class="meter__bar"><div class="meter__now" data-now="88"></div><div class="meter__need" data-need="65"></div></div></div>
+          <div class="meter"><div class="meter__top">Networking (HTTP, TLS, Wi-Fi)<span>Basic</span></div><div class="meter__bar"><div class="meter__now" data-now="40"></div><div class="meter__need" data-need="60"></div></div></div>
+          <div class="meter"><div class="meter__top">Secure coding<span>Beginner</span></div><div class="meter__bar"><div class="meter__now" data-now="25"></div><div class="meter__need" data-need="70"></div></div></div>
+          <div class="meter"><div class="meter__top">Security tools &amp; automated testing<span>Beginner</span></div><div class="meter__bar"><div class="meter__now" data-now="18"></div><div class="meter__need" data-need="60"></div></div></div>
+          <div class="meter"><div class="meter__top">Industry experience<span>Some</span></div><div class="meter__bar"><div class="meter__now" data-now="28"></div><div class="meter__need" data-need="50"></div></div></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3><span class="ico ico--accent">🎒</span>Transferable skills I already bring</h3>
+        <ul class="list small">
+          <li><strong>Programming:</strong> C++, C#, JavaScript and PHP, with a degree CGPA of 3.51 and three Dean's Awards.</li>
+          <li><strong>Software development:</strong> built StartupSphere (web platform), Smart Campus Assistant (Android app) and a 2D Unity game (diploma FYP, IT Ideation Gold), and helped develop a company system as an intern.</li>
+          <li><strong>Front-end design:</strong> my strongest area; I designed the StartupSphere interface, this e-portfolio and my professional portfolio myself.</li>
+          <li><strong>Problem solving &amp; critical thinking:</strong> pitched a product to judges and reached the Top 30 at The Great Challenge Demo Day 2025, then won Bronze at MPI 2025. Chess (Bronze, KO2C 2022) trained me to think several moves ahead.</li>
+          <li><strong>Hardware + software thinking:</strong> ESP32 FYP, RoboPRO trainer, and 3rd finalist in the Line Follower category, 2026.</li>
+          <li><strong>AI literacy:</strong> Google AI Essentials, Prompting Essentials and AI Nation 2030 certificates; taught AI use to pupils and teachers at IT4U 14.0.</li>
+          <li><strong>Teamwork &amp; communication:</strong> secretary, facilitator and trainer in many programmes; I explain technical ideas to school pupils, and I presented products live to online audiences as a part-time live host.</li>
+          <li><strong>Project management &amp; leadership:</strong> Deputy President of PMFIK, Programme Director of IT4U 15.0 and Unity Sport, and now Secretary General of RoboPRO.</li>
+          <li><strong>Integrity with sensitive information:</strong> treasurer for PMFIK and three international programmes, which is the same mindset as protecting user data.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="margin-top:36px">Competency gap analysis</h3>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Career requirement</th><th>My current capability</th><th>Gap</th><th>Improvement needed</th></tr></thead>
+        <tbody>
+          <tr id="gap-G1"><td class="req">G1 · Front-end &amp; UI design</td><td>Good: my favourite and strongest area; designed StartupSphere, this e-portfolio and my professional portfolio</td><td><span class="gap gap--minor">Minor</span></td><td>Learn React; display user data safely to prevent XSS</td></tr>
+          <tr id="gap-G2"><td class="req">G2 · Back-end &amp; APIs</td><td>Intermediate: built StartupSphere with CodeIgniter 4</td><td><span class="gap gap--mod">Moderate</span></td><td>CodeIgniter filters for validation and login checks; rate limiting</td></tr>
+          <tr id="gap-G3"><td class="req">G3 · Programming</td><td>Intermediate in C++, C#, JavaScript, PHP; Dean's Award ×3 and a Gold-winning Unity game</td><td><span class="gap gap--minor">Minor</span></td><td>Clean-code habits and unit testing</td></tr>
+          <tr id="gap-G4"><td class="req">G4 · Databases &amp; SQL</td><td>Intermediate: MySQL (phpMyAdmin) and Firebase</td><td><span class="gap gap--minor">Minor</span></td><td>Bound queries everywhere; limited database permissions; Firebase Security Rules</td></tr>
+          <tr id="gap-G5"><td class="req">G5 · Networking (HTTP, TLS, Wi-Fi)</td><td>Basic: diploma networking subjects, CSA30203, and ESP32 Wi-Fi in my FYP</td><td><span class="gap gap--mod">Moderate</span></td><td>Wireshark practice; enable TLS on my ESP32</td></tr>
+          <tr id="gap-G6"><td class="req">G6 · Secure coding</td><td>Beginner: CSA30203 theory and two cybersecurity challenges</td><td><span class="gap gap--major">Major</span></td><td>PortSwigger Web Security Academy labs (SQLi, XSS, access control)</td></tr>
+          <tr id="gap-G7"><td class="req">G7 · Authentication &amp; access control</td><td>Beginner: login in StartupSphere; Firebase Authentication in Smart Campus Assistant</td><td><span class="gap gap--mod">Moderate</span></td><td>User roles, secure sessions, two-factor login</td></tr>
+          <tr id="gap-G8"><td class="req">G8 · Security testing tools</td><td>Not used yet</td><td><span class="gap gap--major">Major</span></td><td>OWASP ZAP and <code>composer audit</code> on my own projects</td></tr>
+          <tr id="gap-G9"><td class="req">G9 · Git, testing &amp; automation</td><td>Beginner: all my projects are on GitHub, and this site runs on GitHub Pages</td><td><span class="gap gap--mod">Moderate</span></td><td>GitHub Actions running tests and security checks</td></tr>
+          <tr id="gap-G10"><td class="req">G10 · IoT device security</td><td>Beginner: ESP32 work in my FYP and the Line Follower robot (3rd finalist)</td><td><span class="gap gap--mod">Moderate</span></td><td>Encrypted device communication, device login, no hard-coded secrets</td></tr>
+          <tr id="gap-G11"><td class="req">G11 · Industry experience</td><td>Some: 4-month diploma internship (not security-focused)</td><td><span class="gap gap--mod">Moderate</span></td><td>Degree internship as a Software Engineer Intern (Oct 2027)</td></tr>
+          <tr id="gap-G12"><td class="req">G12 · AI tools &amp; AI security</td><td>Basic: Google AI Essentials, Prompting Essentials and AI Nation 2030 certificates</td><td><span class="gap gap--minor">Minor</span></td><td>Review AI-generated code for security problems</td></tr>
+          <tr id="gap-G13"><td class="req">G13 · Communication, teamwork &amp; leadership</td><td>Strong: Deputy President of PMFIK, Programme Director of IT4U 15.0, RoboPRO trainer, facilitator at Kembara Digital, Future Leaders Camp and a Tinkercad workshop</td><td><span class="gap gap--none">None</span></td><td>Technical writing: READMEs and security reports</td></tr>
+          <tr id="gap-G14"><td class="req">G14 · Security certification</td><td>None yet</td><td><span class="gap gap--major">Major</span></td><td>ISC2 Certified in Cybersecurity (CC)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">My most important gaps are <strong>G6 secure coding</strong> and <strong>G8 security tools</strong>. I can build features that work and look good, but I haven't yet proved they resist attacks.</p>
+  </div>
+</section>
+
+<!-- ================= (f) PLAN ================= -->
+<section class="section section--berry" id="plan">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">f · Personal career development plan</div>
+      <h2>My 18-month plan: September 2026 – February 2028</h2>
+    </div>
+
+    <div class="phase reveal">
+      <div class="phase__head"><h3>Phase 1 · FYP 1: build the website and design the 3D models</h3><span class="phase__when">Sep 2026 – Jan 2027 · now</span></div>
+      <div class="table-wrap">
+        <table class="plan">
+          <thead><tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th><th>Gap addressed</th></tr></thead>
+          <tbody>
+            <tr><td class="req">Complete the SmartTactile website <span class="tag">Practical</span></td><td>Build the SmartTactile web system with security from day one: safe login, hashed passwords, input checks and different access for each type of user</td><td>Working website demo; FYP 1 report chapter</td><td>Sep – Dec 2026</td><td>G1, G2, G7</td></tr>
+            <tr><td class="req">Design the 3D models <span class="tag">Skills</span></td><td>Design SmartTactile's 3D models, making sure they are easy and safe for small hands to touch and ready to print in FYP 2</td><td>3D model files and rendered screenshots</td><td>Oct 2026 – Jan 2027</td><td>FYP</td></tr>
+            <tr><td class="req">Plan SmartTactile's security <span class="tag">Practical</span></td><td>Write security requirements into my FYP 1 report: encrypted Wi-Fi between the device and the website, device login, no passwords in the code, and keeping the children's learning data private</td><td>Security section in my FYP 1 report</td><td>Dec 2026 – Jan 2027</td><td>G5, G10</td></tr>
+            <tr><td class="req">Learn web attacks hands-on <span class="tag">Learning</span></td><td>Do PortSwigger Web Security Academy labs (about 2 hours a week), starting with SQL injection, then test what I learn on my own SmartTactile website</td><td>10 solved labs (progress screenshot)</td><td>Oct 2026 – Jan 2027</td><td>G6</td></tr>
+            <tr><td class="req">Search for a suitable internship <span class="tag">Professional</span></td><td>Shortlist 15 companies that offer Software Engineer internships (JobStreet, LinkedIn, UniSZA career centre), note which ones have code reviews or a security team, and update my CV and LinkedIn</td><td>Internship shortlist; updated CV and LinkedIn</td><td>Nov 2026 – Jan 2027</td><td>G11</td></tr>
+            <tr><td class="req">Build my portfolio <span class="tag">Portfolio</span></td><td>Publish this e-portfolio and my professional portfolio; upload StartupSphere, Smart Campus Assistant and my Unity game to GitHub with READMEs and screenshots</td><td>Live website links; 3 GitHub repositories</td><td>By Jan 2027</td><td>G1, G9</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="phase reveal">
+      <div class="phase__head"><h3>Phase 2 · FYP 2: finish the device, print the models, secure my placement</h3><span class="phase__when">Feb 2027 – Jul 2027</span></div>
+      <div class="table-wrap">
+        <table class="plan">
+          <thead><tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th><th>Gap addressed</th></tr></thead>
+          <tbody>
+            <tr><td class="req">Complete the SmartTactile IoT device <span class="tag">Practical</span></td><td>Build and program the ESP32/Arduino device and connect it to the SmartTactile website</td><td>Working prototype; FYP 2 demo video</td><td>Feb – May 2027</td><td>G5, G10</td></tr>
+            <tr><td class="req">Print and test the 3D models <span class="tag">Practical</span></td><td>3D print the models, try them with my supervisor and fix the design based on feedback</td><td>Printed models; before-and-after photos</td><td>Mar – May 2027</td><td>FYP</td></tr>
+            <tr><td class="req">Secure the device connection <span class="tag">Skills</span></td><td>Turn on encrypted communication (HTTPS/MQTTS) between the device and the website, keep the Wi-Fi password and keys out of the code, and use Wireshark to check that the data can't be read</td><td>Wireshark screenshot; security chapter in my FYP 2 report</td><td>Apr – Jun 2027</td><td>G5, G8, G10</td></tr>
+            <tr><td class="req">Secure my internship placement <span class="tag">Professional</span></td><td>Apply to the companies on my shortlist (at least 20 applications), practise interviews using my portfolio, and accept an offer that starts in October 2027</td><td>Application tracker; offer letter</td><td>Feb – Jul 2027</td><td>G11</td></tr>
+            <tr><td class="req">Test my own projects for weaknesses <span class="tag">Skills</span></td><td>Scan StartupSphere and the SmartTactile website with OWASP ZAP and <code>composer audit</code>, then fix what they find</td><td>Before-and-after scan results; list of fixes on GitHub</td><td>Jun – Jul 2027</td><td>G4, G6, G8</td></tr>
+            <tr><td class="req">Show SmartTactile to the public <span class="tag">Professional</span></td><td>Present SmartTactile at the FYP showcase and enter it in an innovation competition, as I did with my diploma FYP</td><td>Showcase poster; competition certificate</td><td>Jun – Jul 2027</td><td>G13</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="table-note reveal">Aug – Sep 2027 (semester break): take the free <strong>ISC2 Certified in Cybersecurity (CC)</strong> course and exam (G14), learn React basics (G1), and get ready for my internship.</p>
+
+    <!-- ✏️ EDIT: change the example companies if you already have a target in mind -->
+    <div class="card intern reveal">
+      <div class="intern__head"><span class="intern__ico">🎯</span><div><span class="tag tag--accent">My internship pick</span><h3>Software Engineer Intern (full-stack web)</h3></div></div>
+      <div class="intern__grid">
+        <div><h4>Why this role suits me</h4><p class="small">It uses what I love most, designing the front end, and the back-end coding I also enjoy. It is the most direct first step to becoming a Secure Software Developer.</p></div>
+        <div><h4>Where I'll look first</h4><p class="small">Companies that build web or mobile systems for real users and review their code for security, such as fintech and banking IT teams, software houses with a security team, MIMOS or CyberSecurity Malaysia.</p></div>
+        <div><h4>Backup choice</h4><p class="small">A web developer internship at an IoT or ed-tech company. It fits SmartTactile, so I can use my FYP experience straight away.</p></div>
+      </div>
+    </div>
+
+    <div class="phase reveal">
+      <div class="phase__head"><h3>Phase 3 · Internship: work like a secure developer</h3><span class="phase__when">Oct 2027 – Feb 2028</span></div>
+      <div class="table-wrap">
+        <table class="plan">
+          <thead><tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th><th>Gap addressed</th></tr></thead>
+          <tbody>
+            <tr><td class="req">Deliver real work <span class="tag">Practical</span></td><td>Build front-end and back-end features for real users, ask for code reviews and follow the company's development process</td><td>Internship logbook; supervisor evaluation</td><td>Oct 2027 – Feb 2028</td><td>G2, G11</td></tr>
+            <tr><td class="req">Apply secure coding at work <span class="tag">Skills</span></td><td>Volunteer for security tasks: fix at least 3 security issues, add input checks and update outdated packages</td><td>Logbook entries; section in my internship report</td><td>During internship</td><td>G6, G8</td></tr>
+            <tr><td class="req">Learn how a company stays secure <span class="tag">Learning</span></td><td>Ask to join a code review or security meeting, and learn how the team stores passwords and keys and releases updates safely</td><td>Notes in my logbook</td><td>Nov 2027 – Jan 2028</td><td>G9</td></tr>
+            <tr><td class="req">Grow my network <span class="tag">Professional</span></td><td>Keep LinkedIn updated and attend at least 2 industry or OWASP Kuala Lumpur events</td><td>Event certificates or photos; LinkedIn posts</td><td>By Feb 2028</td><td>G13</td></tr>
+            <tr><td class="req">Prepare for my first job <span class="tag">Portfolio</span></td><td>Add my internship work and SmartTactile to my CV and portfolio, ask for a reference letter, and apply for Junior Software Engineer roles</td><td>Updated CV; reference letter; job applications</td><td>Jan – Feb 2028</td><td>G11</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="table-note reveal">After this plan: CompTIA Security+ in 2028, register as a Graduate Technologist with MBOT after graduation, and ISC2 CSSLP in the long term once I have enough work experience.</p>
+  </div>
+</section>
+
+<!-- ================= (g) REFLECTION ================= -->
+<section class="section section--tint" id="reflection">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">g · Personal reflection</div>
+      <h2>What this journey taught me about myself</h2>
+    </div>
+    <!-- ✏️ EDIT: read each answer and change any sentence that doesn't sound like you. Your lecturer marks personal, honest reflection. -->
+    <div class="reflect">
+      <details class="reveal" open>
+        <summary><span class="ico">🍵</span>What did I learn about my selected career?</summary>
+        <div class="body"><p>At first I thought security was a separate job, done by “hackers” after the developers finish their work. After exploring three careers, I learned that a Secure Software Developer builds the app <em>and</em> protects it at the same time. That suits me. I love designing how a website looks, and I also like coding the logic behind it. In this career I don't have to stop doing what I love. I just need to do it more carefully.</p><p>I also understood why I didn't choose IoT Security, even though I enjoy robotics and my FYP uses IoT. I am happiest when I am designing and building something people use, not only testing devices.</p></div>
+      </details>
+      <details class="reveal">
+        <summary><span class="ico">🌐</span>How has my understanding of network security changed?</summary>
+        <div class="body"><p>Before CSA30203, I thought network security was about routers and firewalls, the network team's job, not mine. Now I see that everything I build talks over a network. When a student logs in to Smart Campus Assistant, the password travels to Firebase. When a startup signs up on StartupSphere, its data goes into my database. When the SmartTactile device sends data to the website, it travels over Wi-Fi. If I don't protect these paths, someone could steal or change the data.</p><p>For SmartTactile this matters even more. Its users are young children with visual impairments, and they and their teachers trust that the system is safe.</p></div>
+      </details>
+      <details class="reveal">
+        <summary><span class="ico">🎒</span>Which of my existing skills could help me enter this career?</summary>
+        <div class="body"><p>My strongest skill is front-end design. I designed StartupSphere's interface, this e-portfolio and my professional portfolio myself. I can also build a complete system on my own: a website with CodeIgniter 4 and MySQL, an Android app with Firebase, and a game in Unity.</p><p>My organisation life helps too. As treasurer I looked after money that wasn't mine, so I know what it means to be trusted with something important. That is the same feeling as protecting users' data. As Deputy President and Programme Director I learned to plan and finish on time. As a RoboPRO trainer I learned to explain technical things simply, even to school pupils, and my part-time job as a live host made me confident speaking to people I can't see.</p></div>
+      </details>
+      <details class="reveal">
+        <summary><span class="ico">🧩</span>What is my most important competency gap?</summary>
+        <div class="body"><p>Honestly, I have never tried to attack my own projects. My apps work and look nice, but I don't yet know if someone could break in, for example by typing a trick into a login form (SQL injection) or by opening another user's data. I also don't have a security certificate yet.</p><p>So my biggest gap is <strong>hands-on secure coding (G6)</strong>, followed by <strong>using security testing tools (G8)</strong>. My plan in section f fixes these step by step through my own FYP.</p></div>
+      </details>
+      <details class="reveal">
+        <summary><span class="ico">🚀</span>What is the first action I am personally committed to taking?</summary>
+        <div class="body"><p>This semester, while I build the SmartTactile website for FYP 1, I will add security from the start: safe login, hashed passwords and input checks. Every week I will do at least one PortSwigger lab, starting with SQL injection, and try what I learned on my own website. By January 2027 I will write a security section in my FYP 1 report and upload my progress here as evidence.</p></div>
+      </details>
+    </div>
+    <div class="commit reveal">
+      <h3>☕ My commitment</h3>
+      <p>“I will keep designing and building the things I love, but I will make sure each one is safe for the people who use it, especially the children who will use SmartTactile.”</p>
+      <div class="tags"><span class="tag">Start: Sep 2026</span><span class="tag">Check: every month</span><span class="tag">Goal: internship, Oct 2027</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= (h) EVIDENCE ================= -->
+<section class="section section--berry" id="evidence">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">h · Supporting evidence</div>
+      <h2>Evidence &amp; supporting documents</h2>
+    </div>
+    <!-- ✏️ HOW TO ADD EVIDENCE: each <article class="ev"> is one card.
+         data-cat   = which tab it appears in: cert, comp, lead, proj, exp, career
+         data-img   = photos and/or videos (.mp4), separated by commas, e.g. data-img="assets/img/a.jpeg, assets/img/b.mp4"
+                      a YouTube link also works, e.g. https://youtu.be/XXXXXXXXXXX (good for videos bigger than 25 MB)
+         The cards appear in the same order as below, so keep the newest at the top of each group.
+         data-link  = an online link (optional), data-link-label = the button text
+         data-gap   = which skill gaps from section e it supports (optional), e.g. data-gap="G6 G12" -->
+
+    <div class="evtabs reveal" role="tablist" aria-label="Evidence categories">
+      <button type="button" role="tab" class="evtab on" data-tab="cert" aria-selected="true">🎓 Certificates &amp; results</button>
+      <button type="button" role="tab" class="evtab" data-tab="comp" aria-selected="false">🏆 Competitions</button>
+      <button type="button" role="tab" class="evtab" data-tab="lead" aria-selected="false">🌱 Leadership &amp; activities</button>
+      <button type="button" role="tab" class="evtab" data-tab="proj" aria-selected="false">🛠️ Projects</button>
+      <button type="button" role="tab" class="evtab" data-tab="exp" aria-selected="false">💼 Experience</button>
+      <button type="button" role="tab" class="evtab" data-tab="career" aria-selected="false">🔎 Career research</button>
+    </div>
+
+    <div class="evgrid reveal" id="evgrid" role="tabpanel">
+      <!-- ========== 🎓 CERTIFICATES & RESULTS (newest first) ========== -->
+      <article class="ev" id="ev-googleai" data-cat="cert" data-year="2026" data-img="assets/img/cert1.jpeg, assets/img/cert2.jpeg" data-gap="G12"><h4>Google AI Essentials &amp; Prompting Essentials</h4><p>Coursera certificates</p><p class="ev__why">Proves I know how to use AI tools well, which matters as AI changes how software is built (section d).</p></article>
+      <article class="ev" id="ev-aination" data-cat="cert" data-year="2026" data-img="assets/img/ai-nation.jpeg" data-gap="G12"><h4>AI Nation 2030: The MADANI Approach</h4><p>Certificate</p><p class="ev__why">Shows I understand Malaysia's national AI direction, which will shape the jobs I apply for (section d).</p></article>
+      <article class="ev" id="ev-results" data-cat="cert" data-year="2025 – 2026" data-img="assets/img/dean-list-degree1.jpeg, assets/img/dean-list-degree2.jpeg, assets/img/dean-list-degree3.jpeg, assets/img/dean-list-degree4.jpeg, assets/img/dean-list-degree5.jpeg, assets/img/dean-list-degree6.mp4" data-gap="G3"><h4>Dean's Award ×3 &amp; latest results</h4><p>Semester II 2024/2025 · Semester I &amp; II 2025/2026 · CGPA 3.51</p><p class="ev__why">Proves I keep strong results in my degree while leading organisations.</p></article>
+      <article class="ev" id="ev-muet" data-cat="cert" data-year="2023" data-img="assets/img/muet1.jpeg, assets/img/muet2.jpeg"><h4>Malaysian University English Test (MUET)</h4><p>Session 3 2023 · Band 3.5</p><p class="ev__why">Shows my English level, which I use for reports, pitching and international programmes.</p></article>
+      <article class="ev" id="ev-convo" data-cat="cert" data-year="2023" data-img="assets/img/convo1.jpeg, assets/img/convo2.jpeg, assets/img/convo3.jpeg"><h4>KPTM Convocation 2023</h4><p>Diploma in Information Technology, KPTM Batu Pahat</p><p class="ev__why">Shows I completed my diploma, the academic background in section a.</p></article>
+      <article class="ev" id="ev-ceo" data-cat="cert" data-year="2023" data-img="assets/img/kptm-ceo-award1.jpeg, assets/img/kptm-ceo-award2.jpeg, assets/img/kptm-ceo-award3.jpeg" data-gap="G3"><h4>KPTM CEO's Special Award</h4><p>Diploma in IT · CGPA 3.83 · 39th Convocation 2023</p><p class="ev__why">The highest award at my diploma convocation, given for excellent results from start to finish.</p></article>
+      <article class="ev" id="ev-deanlist-diploma" data-cat="cert" data-year="2021 – 2023" data-img="assets/img/dean-list-diploma1.jpeg, assets/img/dean-list-diploma2.jpeg, assets/img/dean-list-diploma3.jpeg, assets/img/dean-list-diploma4.jpeg, assets/img/dean-list-diploma5.jpeg" data-gap="G3"><h4>Dean's List every semester</h4><p>Diploma in Information Technology · CGPA 3.83</p><p class="ev__why">My diploma results were excellent in every semester. This is the base I build on in my degree.</p></article>
+
+      <!-- ========== 🏆 COMPETITIONS (newest first) ========== -->
+      <!-- ✏️ EDIT: if your team won a medal at SAF 2026, add the place to the title, e.g. "SAF 2026: Esports (PUBG Mobile), Gold" -->
+      <article class="ev" id="ev-saf2026" data-cat="comp" data-year="2026" data-img="assets/img/saf2026-esport1.jpeg, assets/img/saf2026-esport2.jpeg, assets/img/saf2026-esport3.jpeg" data-gap="G13"><h4>SAF 2026: Esports (PUBG Mobile)</h4><p>Sukan Antara Fakulti (inter-faculty games) · PUBG Mobile player for Team FIK</p><p class="ev__why">Shows teamwork and quick decisions under pressure, where the whole squad has to communicate and move as one.</p></article>
+      <article class="ev" id="ev-robotic" data-cat="comp" data-year="2026" data-img="assets/img/line-follower1.jpeg, assets/img/line-follower2.jpeg, assets/img/line-follower3.jpeg, assets/img/line-follower4.jpeg, assets/img/line-follower5.mp4, assets/img/line-follower6.mp4" data-gap="G10"><h4>Line Follower: 3rd finalist</h4><p>International World Robotic Center Competition 2026 · University/Public category</p><p class="ev__why">Proves my hardware and software skills, which I now use in SmartTactile.</p></article>
+      <article class="ev" id="ev-cybersecurity" data-cat="comp" data-year="2026" data-img="assets/img/hackaton8.jpeg" data-gap="G6 G12"><h4>Agentic AI Cybersecurity Hackathon 2026</h4><p>UTAR · participation certificate</p><p class="ev__why">Shows I am already exploring where AI and security meet, one of the trends in section d.</p></article>
+      <article class="ev" id="ev-siber" data-cat="comp" data-year="2026" data-img="assets/img/siber-merdeka.jpeg" data-gap="G6"><h4>Siber Merdeka Challenge 2026: Pintasan Digital</h4><p>UTHM · with GDEX and Anon Security · participation certificate</p><p class="ev__why">My first hands-on cybersecurity challenge. It showed me how attackers think, which is why I explored Application Security in section b.</p></article>
+      <article class="ev" id="ev-saf2025" data-cat="comp" data-year="2025" data-img="assets/img/saf2025-1.jpeg, assets/img/saf2025-2.mp4, assets/img/saf2025-3.jpeg, assets/img/saf2025-4.jpeg, assets/img/saf2025-5.jpeg"><h4>SAF 2025: Runner-up</h4><p>Sukan Antara Fakulti (inter-faculty games) · Team FIK</p><p class="ev__why">Shows teamwork and commitment outside the classroom.</p></article>
+      <article class="ev" id="ev-saf2025chess" data-cat="comp" data-year="2025" data-img="assets/img/saf2025-chess1.jpeg, assets/img/saf2025-chess2.jpeg, assets/img/saf2025-chess3.jpeg, assets/img/saf2025-chess4.jpeg"><h4>SAF 2025: Chess</h4><p>Sukan Antara Fakulti (inter-faculty games) · chess player for Team FIK</p><p class="ev__why">Shows strategic thinking and focus. I have played competitive chess since my diploma (KO2C 2022, SUPTEM 2023).</p></article>
+      <article class="ev" id="ev-mpi" data-cat="comp" data-year="2025" data-img="assets/img/mpi2025-bronze1.jpeg, assets/img/mpi2025-bronze2.jpeg, assets/img/mpi2025-bronze3.jpeg, assets/img/mpi2025-bronze4.jpeg, assets/img/mpi2025-bronze5.jpeg"><h4>MPI 2025: Bronze medal</h4><p>Minggu Penyelidikan &amp; Inovasi, UniSZA</p><p class="ev__why">Proves problem solving and teamwork: expert judges rated our product and gave it a medal.</p></article>
+      <article class="ev" id="ev-greatchallenge" data-cat="comp" data-year="2025" data-img="assets/img/great-challenge1.jpeg, assets/img/great-challenge2.jpeg, assets/img/great-challenge3.jpeg, assets/img/great-challenge4.jpeg, assets/img/great-challenge5.jpeg, assets/img/great-challenge6.jpeg"><h4>The Great Challenge: Top 30 finalist</h4><p>Demo Day 2025 · with MRANTI</p><p class="ev__why">Proves I can pitch a tech product to industry judges.</p></article>
+      <article class="ev" id="ev-hackathon" data-cat="comp" data-year="2024" data-img="assets/img/hackaton1.jpeg, assets/img/hackaton2.jpeg, assets/img/hackaton3.jpeg, assets/img/hackaton4.jpeg, assets/img/hackaton5.jpeg, assets/img/hackaton6.jpeg, assets/img/hackaton7.jpeg"><h4>The Great Challenge Weekend Hackathon 2024</h4><p>With MRANTI · one of UniSZA's Top 10 teams chosen to pitch on stage</p><p class="ev__why">Shows I can build and pitch a tech idea with a team in one weekend. This is where our Top 30 product started.</p></article>
+      <!-- ✏️ CHECK: your About section says "1st place, sports parade (SAF24)". If SAF 2024 was runner-up overall AND 1st in the parade, both are fine. -->
+      <article class="ev" id="ev-saf2024" data-cat="comp" data-year="2024" data-img="assets/img/saf2024-1.jpeg, assets/img/saf2024-2.jpeg, assets/img/saf2024-3.jpeg, assets/img/saf2024-4.jpeg, assets/img/saf2024-5.jpeg"><h4>SAF 2024: Runner-up</h4><p>Sukan Antara Fakulti (inter-faculty games) · Team FIK</p><p class="ev__why">Shows teamwork and commitment. As PMFIK Exco Sports &amp; Recreation, I helped prepare our faculty's team.</p></article>
+      <!-- ✏️ EDIT: write what Colorneon Splash Fiesta 3.0 was and what you did (e.g. "Colour run · UniSZA · committee member") -->
+      <article class="ev" id="ev-colorneon" data-cat="comp" data-year="2024" data-img="assets/img/colorneon1.jpeg, assets/img/colorneon2.jpeg"><h4>Colorneon Splash Fiesta 3.0</h4><p>UniSZA · 2024</p><p class="ev__why">Shows I take an active part in campus life and enjoy working with people outside class.</p></article>
+      <article class="ev" id="ev-ideation" data-cat="comp" data-year="2023" data-img="assets/img/it-ideation-gold1.jpeg, assets/img/it-ideation-gold2.jpeg, assets/img/it-ideation-gold3.jpeg, assets/img/it-ideation-gold4.jpeg, assets/img/it-ideation-gold5.mp4" data-gap="G3"><h4>IT Ideation 2023: Gold</h4><p>My diploma FYP, a 2D Unity game · KPTM Batu Pahat</p><p class="ev__why">Proves I can build and present a complete software project on my own.</p></article>
+      <article class="ev" id="ev-netball" data-cat="comp" data-year="2023" data-img="assets/img/kptm-netball1.jpeg, assets/img/kptm-netball2.jpeg"><h4>KPTM Netball Competition: Gold</h4><p>Gold medal · netball team</p><p class="ev__why">Shows teamwork, discipline and staying calm under pressure.</p></article>
+      <article class="ev" id="ev-suptem" data-cat="comp" data-year="2023" data-img="assets/img/suptem1.jpeg, assets/img/suptem2.jpeg, assets/img/suptem3.jpeg, assets/img/suptem4.jpeg, assets/img/suptem5.jpeg, assets/img/suptem6.jpeg"><h4>Sukan Kolej Poly-Tech MARA (SUPTEM) 2023</h4><p>Chess player for KPTM Batu Pahat · final year of my diploma</p><p class="ev__why">Shows I stayed active in sport while finishing my diploma with excellent results.</p></article>
+      <article class="ev" id="ev-chess" data-cat="comp" data-year="2022" data-img="assets/img/open-chess-kuptm1.jpeg, assets/img/open-chess-kuptm2.jpeg"><h4>KUPTM Open Chess Championship (KO2C) 2022: Bronze</h4><p>Bronze medal · Best KUPTM/KPTM category</p><p class="ev__why">Shows strategic thinking: planning moves ahead, the same skill I use to predict how a system could be attacked.</p></article>
+
+      <!-- ========== 🌱 LEADERSHIP & ACTIVITIES (newest first) ========== -->
+      <!-- 📤 upload: save as assets/img/robopro.jpeg, then add data-img="assets/img/robopro.jpeg" to the line below. More than one photo or video? Separate them with commas. -->
+      <article class="ev" id="ev-robopro" data-cat="lead" data-year="2026" data-gap="G13"><h4>RoboPRO Club: trainer &amp; Secretary General</h4><p>Trainer 2025/2026 · Secretary General 2026/2027</p><p class="ev__why">Proves I can explain technical things simply, even to school pupils.</p></article>
+      <!-- ✏️ EDIT: add the date (e.g. "· 20 November 2026"), and change "Participant" if you were on the organising committee -->
+      <article class="ev" id="ev-todak" data-cat="lead" data-year="2026" data-img="assets/img/todak1.jpeg, assets/img/todak2.jpeg, assets/img/todak3.jpeg, assets/img/todak4.mp4"><h4>Todak Academy talk: Esports Careers &amp; 3D Game Asset Production</h4><p>Participant · with Todak Academy · UniSZA</p><p class="ev__why">Shows I look for industry exposure: I learned how careers in esports work and watched a game character being animated in Blender, which helps the 3D modelling I am learning for my FYP.</p></article>
+      <article class="ev" id="ev-tinkercad" data-cat="lead" data-year="2026" data-img="assets/img/tinkercad-workshop.jpeg" data-gap="G13"><h4>Facilitator, Tinkercad Workshop: Circuit &amp; 3D Modelling</h4><p>RoboPRO Club with Pejabat Pendidikan Daerah (PPD) Besut · FIK, UniSZA Kampus Besut · 26 September 2026</p><p class="ev__why">Proves I can teach school pupils hands-on technical skills: simple circuits and 3D design.</p></article>
+      <article class="ev" id="ev-futureleaders" data-cat="lead" data-year="2026" data-img="assets/img/future-leaders-camp.jpeg" data-gap="G13"><h4>Facilitator, Future Leaders Camp</h4><p>PMFIK with PPD Kemaman · SMK Sultan Ismail, Kemaman · 16–18 July 2026</p><p class="ev__why">Shows I can guide and motivate a group of school students over a three-day camp.</p></article>
+      <article class="ev" id="ev-kembara" data-cat="lead" data-year="2026" data-img="assets/img/kembara-digital1.jpeg, assets/img/kembara-digital2.jpeg" data-gap="G13"><h4>Facilitator and Registration &amp; Cleanliness Committee, Kembara Digital Perhentian</h4><p>PMFIK with PPD Besut · SK Pulau Perhentian · 27–28 June 2026</p><p class="ev__why">Shows I can take on two jobs at once: teaching digital skills to pupils and running registration for the programme.</p></article>
+      <!-- ✏️ EDIT: change "RoboPRO trainer" if your role at FIESTA was different (e.g. committee or judge) -->
+      <article class="ev" id="ev-fiesta" data-cat="lead" data-year="2026" data-img="assets/img/fiesta1.jpeg, assets/img/fiesta2.jpeg, assets/img/fiesta3.jpeg, assets/img/fiesta4.mp4" data-gap="G13"><h4>RoboPRO trainer, FIESTA UniSZA 2026: robot sumo</h4><p>Festival Inovasi dan Eksplorasi Sains &amp; Teknologi · UniSZA · 13–15 June 2026</p><p class="ev__why">Shows I can run a hands-on robotics activity for school pupils, from preparing the robots to running the sumo matches.</p></article>
+      <article class="ev" id="ev-smartthink" data-cat="lead" data-year="2026" data-img="assets/img/smartthink-olympiad.jpeg"><h4>Food, Drinks &amp; Cleanliness Committee, SmartThink Olympiad</h4><p>PMFIK · FIK, UniSZA · 12 June 2026</p><p class="ev__why">Shows I am happy to do the behind-the-scenes work that keeps an event running smoothly.</p></article>
+      <article class="ev" id="ev-it4u" data-cat="lead" data-year="2026" data-img="assets/img/it4u-festival1.jpeg, assets/img/it4u-festival2.jpeg, assets/img/it4u-festival3.jpeg, assets/img/it4u-festival4.jpeg, assets/img/it4u-festival5.jpeg, assets/img/it4u-festival6.jpeg, assets/img/it4u-festival7.jpeg" data-gap="G13"><h4>Programme Director, Festival IT4U 15.0</h4><p>“Ke Arah Generasi Khalifah Masa Depan Celik AI” · with Pejabat Pendidikan Daerah (PPD) Besut · 13–14 May 2026 · certificates as Director, Activities &amp; Programme Committee, and Facilitator</p><p class="ev__why">Proves I can plan and deliver a big programme from start to finish.</p></article>
+      <article class="ev" id="ev-silat2026" data-cat="lead" data-year="2026" data-img="assets/img/silat2026-1.jpeg, assets/img/silat2026-2.jpeg, assets/img/silat2026-3.jpeg"><h4>Silat Belt Promotion Course: green belt</h4><p>Persatuan Seni Silat Gayong Jati Malaysia (PSSGJM), UniSZA Kampus Besut · Session 2025/2026</p><p class="ev__why">Shows I stayed committed: I passed the next grading a year after my white belt.</p></article>
+      <article class="ev" id="ev-gemersik" data-cat="lead" data-year="2025 – 2026" data-img="assets/img/gemersik-budaya.jpeg"><h4>Silat performance, Gemersik Budaya 4.0</h4><p>Persatuan Mahasiswa Fakulti Biosumber dan Industri Makanan (FBIM), UniSZA · Session 2025/2026</p><p class="ev__why">Shows I perform under pressure in front of an audience, and support programmes run by other faculties.</p></article>
+      <article class="ev" id="ev-pmfik" data-cat="lead" data-year="2025" data-img="assets/img/pmfik-deputy-president1.jpeg, assets/img/pmfik-deputy-president2.jpeg, assets/img/pmfik-deputy-president3.jpeg, assets/img/pmfik-deputy-president4.jpeg" data-gap="G13"><h4>Deputy President, PMFIK</h4><p>Persatuan Mahasiswa Fakulti Informatik dan Komputeran · Session 2025/2026</p><p class="ev__why">Proves leadership: I help run a faculty-wide student association.</p></article>
+      <article class="ev" id="ev-esport" data-cat="lead" data-year="2025" data-img="assets/img/secretary-esport.jpeg" data-gap="G13"><h4>Secretary, IndoMas Esports 2025 (international)</h4><p>With Universitas Muhammadiyah Tasikmalaya (UMTAS) and Universitas Informatika dan Bisnis Indonesia (UNIBI)</p><p class="ev__why">Shows I can handle the documents and communication for a programme with partners from another country.</p></article>
+      <article class="ev" id="ev-exacab" data-cat="lead" data-year="2025" data-img="assets/img/treasurer-exacab.jpeg"><h4>Treasurer, EXACAB: Exploring Art and Culture Across Borders Through Metaverse (international)</h4><p>With UMTAS and UNIBI, Indonesia</p><p class="ev__why">Shows I can be trusted to manage the money for an international programme.</p></article>
+      <article class="ev" id="ev-metaverse" data-cat="lead" data-year="2025" data-img="assets/img/treasurer-metaverse.jpeg"><h4>Treasurer, Metaverse 101: Creating Your First Virtual Space (international)</h4><p>With UMTAS and UNIBI, Indonesia</p><p class="ev__why">Shows I can be trusted to manage the money for an international programme.</p></article>
+      <article class="ev" id="ev-workshop" data-cat="lead" data-year="2025" data-img="assets/img/treasurer-workshop.jpeg"><h4>Treasurer, 3D Workshop: Crafting Culture in Digital Form (international)</h4><p>With UMTAS and UNIBI, Indonesia</p><p class="ev__why">Shows I can be trusted to manage the money for an international programme.</p></article>
+      <article class="ev" id="ev-silat2025" data-cat="lead" data-year="2025" data-img="assets/img/silat2025-1.jpeg, assets/img/silat2025-2.jpeg, assets/img/silat2025-3.jpeg"><h4>Silat Belt Promotion Course: white belt</h4><p>Persatuan Seni Silat Gayong Jati Malaysia (PSSGJM), UniSZA Kampus Besut · Session 2024/2025</p><p class="ev__why">Shows discipline: I trained regularly and passed my first belt grading.</p></article>
+      <article class="ev" id="ev-treasurer" data-cat="lead" data-year="2024 – 2025" data-img="assets/img/treasurer1.jpeg, assets/img/treasurer2.jpeg"><h4>Treasurer 1, PMFIK</h4><p>Persatuan Mahasiswa Fakulti Informatik dan Komputeran · Session 2024/2025</p><p class="ev__why">Proves I can be trusted with sensitive things, the same mindset as protecting user data.</p></article>
+      <article class="ev" id="ev-sport" data-cat="lead" data-year="2024 – 2025" data-img="assets/img/sport-exco1.jpeg, assets/img/sport-exco2.jpeg, assets/img/sport-exco3.jpeg, assets/img/sport-exco4.jpeg" data-gap="G13"><h4>Exco Sports &amp; Recreation, PMFIK</h4><p>Persatuan Mahasiswa Fakulti Informatik dan Komputeran · Session 2024/2025</p><p class="ev__why">Shows I can organise sports events and lead teams, such as our faculty's SAF 2024 team.</p></article>
+
+      <!-- ========== 🛠️ PROJECTS ========== -->
+      <!-- ✏️ GITHUB LINKS: each project's "View on GitHub" button searches your GitHub for that project.
+           For a direct link, open the repo on GitHub, copy its address (e.g. https://github.com/syhrahhh11/StartupSphere)
+           and paste it into data-link="..." on that project's line. -->
+      <!-- 📤 upload: save as assets/img/smarttactile.jpeg, then add data-img="assets/img/smarttactile.jpeg" to the line below. More than one photo or video? Separate them with commas. -->
+      <article class="ev" id="ev-fyp" data-cat="proj" data-year="2026" data-gap="G5 G10" data-link="https://github.com/syhrahhh11?tab=repositories&amp;q=SmartTactile" data-link-label="View on GitHub"><h4>SmartTactile (degree FYP)</h4><p>An IoT-enabled semantic learning system for animal classification among primary school students with visual impairments</p><p class="ev__why">My main project, and where I practise secure web and IoT development: encrypted Wi-Fi, device login and keeping children's data private.</p></article>
+      <article class="ev" id="ev-startupsphere" data-cat="proj" data-year="2026" data-img="assets/img/startupsphere1.jpg, assets/img/startupsphere2.jpg, assets/img/startupsphere3.jpg, assets/img/startupsphere4.jpg" data-gap="G1 G2 G4 G7" data-link="https://github.com/syhrahhh11?tab=repositories&amp;q=StartupSphere" data-link-label="View on GitHub"><h4>StartupSphere</h4><p>Startup incubation &amp; mentorship platform · CodeIgniter 4 + MySQL · Web Application Development, Semester II 2025/2026</p><p class="ev__why">Proves I can build a full web system with logins for different users and a MySQL database.</p></article>
+      <article class="ev" id="ev-smartcampus" data-cat="proj" data-year="2026" data-img="assets/img/smart-campus1.jpg, assets/img/smart-campus2.jpg" data-gap="G4 G7" data-link="https://github.com/syhrahhh11?tab=repositories&amp;q=Smart+Campus" data-link-label="View on GitHub"><h4>Smart Campus Assistant</h4><p>Android app · Android Studio + Firebase · Semester II 2025/2026</p><p class="ev__why">Proves I can build a mobile app that logs users in and stores their data in the cloud.</p></article>
+      <article class="ev" id="ev-projects" data-cat="proj" data-year="2026" data-img="assets/img/eportfolio.jpeg" data-gap="G1 G9" data-link="https://github.com/syhrahhh11/eportfolio_nurulsyahirah" data-link-label="View on GitHub"><h4>This e-portfolio</h4><p>Designed and hand-coded in HTML, CSS and JavaScript · hosted on GitHub Pages</p><p class="ev__why">Proves my front-end design skill, my strongest area, and my use of Git and GitHub.</p></article>
+      <article class="ev" id="ev-proportfolio" data-cat="proj" data-year="2026" data-gap="G1" data-link="https://syhrahhh11.github.io/portfolio_nurulsyahirah/" data-link-label="View site"><h4>Professional portfolio</h4><p>My job-hunting website for recruiters</p><p class="ev__why">Proves I can design for a different audience, in a clean corporate style.</p></article>
+      <!-- 📤 upload: save as assets/img/unity-game.jpeg, then add data-img="assets/img/unity-game.jpeg" to the line below. A gameplay video (.mp4) works too. -->
+      <article class="ev" id="ev-unity" data-cat="proj" data-year="2023" data-gap="G3" data-link="https://github.com/syhrahhh11?tab=repositories&amp;q=Unity" data-link-label="View on GitHub"><h4>2D Unity game (diploma FYP)</h4><p>Built from scratch in Unity with C# · IT Ideation Gold 2023</p><p class="ev__why">Proves my programming and game-logic skills in C#.</p></article>
+
+      <!-- ========== 💼 EXPERIENCE (newest first) ========== -->
+      <article class="ev" id="ev-google" data-cat="exp" data-year="2026" data-img="assets/img/google-visit1.jpeg, assets/img/google-visit2.jpeg, assets/img/google-visit3.jpeg, assets/img/google-visit4.jpeg"><h4>Industrial visit: Google</h4><p>Exposure to engineering culture</p><p class="ev__why">Showed me how a top tech company works.</p></article>
+      <article class="ev" id="ev-community" data-cat="exp" data-year="2026" data-img="assets/img/community-service1.jpeg, assets/img/community-service2.jpeg, assets/img/community-service3.jpeg, assets/img/community-service4.jpeg, assets/img/community-service5.jpeg, assets/img/community-service6.jpeg, assets/img/community-service7.jpeg, assets/img/community-service8.jpeg, assets/img/community-service9.jpeg"><h4>International Community Service</h4><p>Cross-border volunteering programme</p><p class="ev__why">Shows I can work with people from other countries.</p></article>
+      <!-- ✏️ EDIT: upload your CV (without your referees' phone numbers and emails) as assets/docs/CV_Nurul_Syahirah.pdf -->
+      <article class="ev" id="ev-cv" data-cat="exp" data-year="2026" data-link="assets/docs/CV_Nurul_Syahirah.pdf" data-link-label="Open CV"><h4>My CV</h4><p>Education, experience, skills and achievements</p><p class="ev__why">One document that summarises everything in this e-portfolio.</p></article>
+      <article class="ev" id="ev-vista" data-cat="exp" data-year="2024" data-img="assets/img/part-time4.mp4, assets/img/part-time5.mp4, assets/img/part-time6.jpeg, assets/img/part-time7.jpeg, assets/img/part-time8.jpeg, assets/img/part-time9.jpeg, assets/img/part-time10.jpeg, assets/img/part-time11.jpeg, assets/img/part-time12.jpeg" data-gap="G13"><h4>Part-time: Content Creator cum Live Host</h4><p>Vista Impian Sdn. Bhd. · June – September 2024</p><p class="ev__why">Shows confident communication: I presented products live to online audiences and made content to reach them.</p></article>
+      <article class="ev" id="ev-bisworld" data-cat="exp" data-year="2023" data-img="assets/img/bisworld-internship.jpeg" data-gap="G11"><h4>Internship: BisWorld Solution Sdn. Bhd.</h4><p>July – October 2023</p><p class="ev__why">Proves real industry experience building a company system.</p></article>
+      <article class="ev" id="ev-verns" data-cat="exp" data-year="2021 – 2024" data-img="assets/img/part-time1.jpeg, assets/img/part-time2.mp4, assets/img/part-time3.jpeg"><h4>Part-time: Promoter &amp; Cashier</h4><p>Vern's, Batu Pahat Mall and Aeon Big · Mar – Apr 2021, Mar – Apr 2022, Jan – Apr 2024</p><p class="ev__why">Shows customer service, honest handling of money and working under pressure.</p></article>
+
+      <!-- ========== 🔎 CAREER RESEARCH ========== -->
+      <!-- 📤 upload: save as assets/img/jobs/software-engineer-ad.png, then add data-img="assets/img/jobs/software-engineer-ad.png" to the line below. -->
+      <article class="ev" id="ev-job-ssd" data-cat="career" data-year="2026"><h4>Job ad: Junior Software Engineer</h4><p>JobStreet or LinkedIn</p><p class="ev__why">Shows what employers really ask for in my selected career.</p></article>
+      <!-- 📤 upload: save as assets/img/jobs/appsec-ad.png, then add data-img="assets/img/jobs/appsec-ad.png" to the line below. -->
+      <article class="ev" id="ev-job-appsec" data-cat="career" data-year="2026"><h4>Job ad: Application Security Engineer</h4><p>JobStreet or LinkedIn</p><p class="ev__why">Shows the skills and certificates needed for career 2 in section b.</p></article>
+      <!-- 📤 upload: save as assets/img/jobs/iot-security-ad.png, then add data-img="assets/img/jobs/iot-security-ad.png" to the line below. -->
+      <article class="ev" id="ev-job-iot" data-cat="career" data-year="2026"><h4>Job ad: IoT Security Engineer</h4><p>JobStreet or LinkedIn</p><p class="ev__why">Shows the skills and certificates needed for career 3 in section b.</p></article>
+      <article class="ev" id="ev-isc2" data-cat="career" data-year="2026" data-gap="G14" data-link="https://www.isc2.org/certifications/cc" data-link-label="Open source"><h4>ISC2 Certified in Cybersecurity (CC)</h4><p>Certification requirements · isc2.org</p><p class="ev__why">The first security certificate in my plan (section f).</p></article>
+      <article class="ev" id="ev-comptia" data-cat="career" data-year="2026" data-link="https://www.comptia.org/certifications/security" data-link-label="Open source"><h4>CompTIA Security+</h4><p>Certification requirements · comptia.org</p><p class="ev__why">My next certificate after this plan, in 2028.</p></article>
+      <article class="ev" id="ev-portswigger" data-cat="career" data-year="2026" data-gap="G6" data-link="https://portswigger.net/web-security" data-link-label="Open source"><h4>PortSwigger Web Security Academy</h4><p>Free hands-on training labs</p><p class="ev__why">My main training for secure coding (gap G6).</p></article>
+      <article class="ev" id="ev-owasp" data-cat="career" data-year="2026" data-gap="G13" data-link="https://owasp.org/www-chapter-kuala-lumpur/" data-link-label="Open source"><h4>OWASP Kuala Lumpur chapter</h4><p>Professional security community</p><p class="ev__why">Where I will meet security professionals during my internship (section f).</p></article>
+      <article class="ev" id="ev-mbot" data-cat="career" data-year="2026" data-link="https://www.mbot.org.my/" data-link-label="Open source"><h4>Malaysia Board of Technologists (MBOT)</h4><p>Professional body</p><p class="ev__why">The professional body I will register with after graduation.</p></article>
+    </div>
+
+    <h3 class="reveal" style="margin-top:44px">🪪 My professional profile</h3>
+    <div class="btns reveal">
+      <!-- ✏️ EDIT: upload your CV (without your referees' phone numbers) as assets/docs/CV_Nurul_Syahirah.pdf -->
+      <a class="btn btn--solid" href="https://syhrahhh11.github.io/portfolio_nurulsyahirah/" target="_blank" rel="noopener">💼 My professional portfolio ↗</a>
+      <a class="btn btn--ghost" href="assets/docs/CV_Nurul_Syahirah.pdf" target="_blank" rel="noopener">📄 CV</a>
+      <a class="btn btn--ghost" href="https://www.linkedin.com/in/nurulsyahirahelias/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn--ghost" href="https://github.com/syhrahhh11" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>🍵 Brewed by <strong>Nurul Syahirah Elias</strong> · CSA30203 Special Topics in Computer Network Security · Individual e-Portfolio · <span id="year">2026</span></p>
+    <p><a href="https://syhrahhh11.github.io/portfolio_nurulsyahirah/" target="_blank" rel="noopener">Professional portfolio ↗</a> · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<button class="icon-btn to-top" type="button" onclick="window.scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+  <button class="icon-btn lightbox__close" type="button" aria-label="Close">✕</button>
+  <div><img src="" alt=""><p></p></div>
+</div>
+
+<div class="evm" id="evm" role="dialog" aria-modal="true" aria-labelledby="evm-title" hidden>
+  <div class="evm__panel">
+    <button type="button" class="icon-btn evm__x" data-close aria-label="Close">✕</button>
+    <div class="evm__media">
+      <div class="evm__stage" id="evm-stage"></div>
+      <button type="button" class="evm__arrow evm__arrow--l" data-photo="-1" aria-label="Previous photo">‹</button>
+      <button type="button" class="evm__arrow evm__arrow--r" data-photo="1" aria-label="Next photo">›</button>
+      <span class="evm__count" id="evm-count"></span>
+      <div class="evm__thumbs" id="evm-thumbs"></div>
+    </div>
+    <div class="evm__info">
+      <div class="evm__meta" id="evm-meta"></div>
+      <h3 id="evm-title"></h3>
+      <p class="evm__sub" id="evm-sub"></p>
+      <h4>📌 What this proves</h4>
+      <p id="evm-why"></p>
+      <div id="evm-gaps">
+        <h4>🎯 Skill gap it supports</h4>
+        <div class="evm__sup" id="evm-sup"></div>
+      </div>
+      <div class="evm__act" id="evm-act"></div>
+    </div>
+    <div class="evm__nav">
+      <button type="button" class="btn btn--ghost" data-step="-1">← Previous</button>
+      <span id="evm-pos"></span>
+      <button type="button" class="btn btn--ghost" data-step="1">Next →</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/bg.js"></script>
+</body>
+</html>
